@@ -8,3 +8,6 @@ DATA/app.db
 DATA/users.txt
 .streamlit/secrets.toml
 practice/
+DATA/app.db
+__pycache__/
+practice/
